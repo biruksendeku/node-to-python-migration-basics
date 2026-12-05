@@ -1,8 +1,52 @@
 node_modules/
 npm-debug.log*
 .env
+# ---------- Node ----------
+node_modules/
+npm-debug.log*
+/node/.npm
+/node/.env
+
+# ---------- Redis ----------
+dump.rdb
+
+# ---------- Django ----------
+*.log
+/python/db.sqlite3
+/python/db.sqlite3-journal
+/python/staticfiles/
+/python/media/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+/python/*.egg-info/
+/python/.eggs/
+
+# ---------- Virtual envs ----------
+/python/.venv/
+/python/venv/
+/python/env/
+/python/ENV/
+
+# ---------- Env / secrets ----------
+.env
 .env.*
 !.env.example
-.npm
-dump.rdb
+
+# ---------- Testing / tooling ----------
+.pytest_cache/
+.coverage
+/python/htmlcov/
+/python/coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# ---------- OS / editor ----------
 .DS_Store
+.Thumbs.db
+.idea/
+.vscode/
