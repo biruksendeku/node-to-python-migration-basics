@@ -16,7 +16,13 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
+from . import views
 
 urlpatterns = [
+    # Keep Django's built-in admin page available at /admin/.
     path('admin/', admin.site.urls),
+    # The empty route means the site's home URL: http://localhost:8000/.
+    path('', views.home, name='home'),
+    # <str:user_id> captures one piece of text from the URL, like Express's :id.
+    path('users/<str:user_id>/', views.user_detail, name='user_detail'),
 ]
